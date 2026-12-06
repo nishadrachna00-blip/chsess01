@@ -1,0 +1,6 @@
+{
+  "name": "KnightSight",
+  "description": "Local Stockfish chess analysis, move-by-move game review, and an AI chess coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
